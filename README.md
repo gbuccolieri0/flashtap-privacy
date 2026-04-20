@@ -1,0 +1,2 @@
+# flashtap-privacy
+privacy policy
